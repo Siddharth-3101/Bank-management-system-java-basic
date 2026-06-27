@@ -13,6 +13,8 @@ public class RDAccount extends Account{
 	}
 	@Override
 	public float calculateInterest() {
-		return ((principal * tenure * rateOfInterest) / 100);
+		int months = tenure * 12;
+
+        return (principal *months *(months + 1) *  rateOfInterest) / 24;
 		}
 }
